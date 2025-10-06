@@ -39,11 +39,11 @@ export function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
            <Link href="/" className="flex items-center gap-2 group">
-  {/* <img 
+  <img 
     src="/AVACLOGO.png" 
     alt="HVAC Eagle Logo" 
     className="h-20 w-auto"
-  /> */}
+  />
 </Link>
 
           {/* Desktop Navigation */}
